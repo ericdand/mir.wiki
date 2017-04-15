@@ -65,7 +65,7 @@ They aren't too specific about how their sigmoid works, but if it does simply ma
 
 All other papers which use "chord" use it in some other kind of learning/classification model, where non-numerical data (e.g. chord names, a reasonable interpretation of "chord") might be used directly. Regardless of how exactly chord is (mis)used, I have discovered over the course of this reading adventure that valence is significantly harder to extract than arousal [4], which can be mostly measured by the loudness of a piece. Measures that extract the loudness in more human ways (e.g. high, grating pitches are "louder" than medium-low, soothing pitches, even if the latter has more energy) are better predictors of arousal.
 
-For this reason, I recommend we simply proceed without chord. Whether ill-defined or mis-used, it is certainly unlikely contributes little to contribute much to the arousal of a piece.
+For this reason, I recommend we simply proceed without chord. Whether ill-defined or mis-used, it is certainly unlikely to contribute much to the arousal of a piece.
 
 
 References
